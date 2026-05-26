@@ -5,7 +5,6 @@ This module handles opinionated Google Cloud Platform [cloud router](https://clo
 ## Compatibility
 
 This module is meant for use with Terraform 1.3+ and tested using Terraform 1.3+. If you find incompatibilities using Terraform >=1.3, please open an issue.
-
 ## Version
 
 Upgrade guides:
